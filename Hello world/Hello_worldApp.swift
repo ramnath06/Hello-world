@@ -12,6 +12,7 @@ struct Hello_worldApp: App {
     var body: some Scene {
         WindowGroup {
             ContentView()
+            
         }
     }
 }
